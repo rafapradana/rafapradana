@@ -1,13 +1,13 @@
 ## M. Rafa Shaquille Pradana
 
 **AI Engineer** @ Sarana.ai </br>
-**Software Engineering (RPL) Student** @ SMKN 4 Malang (Graduating in 2027)
+**RPL (Software Engineering) Student** @ SMKN 4 Malang (Graduating in 2027)
 
 </br>
 
 | Year | Achievement |
 |------|-------------|
-| **2026** | 🥈 **2nd Place** — LKS Dikmen Kota Malang Web Technology 2026  |
+| **2026** | 🥈 **2nd Place** — LKS Dikmen Kota Malang Web Technology 2025  |
 | **2025** | 🏆 **Most Progressive Team** — Jagoan Hosting Infra Competition 2025 |
 
 </br>
